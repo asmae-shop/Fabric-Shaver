@@ -1,0 +1,15 @@
+# Le dépôt GitHub (public, obligatoire pour GitHub Pages gratuit) ne contient QUE le site.
+# Tout le reste reste sur votre PC.
+scripts/
+.claude/
+benchmark.md
+README.md
+apps-script.gs
+
+# Anciennes photos plus utilisées par la page
+assets/before.webp
+assets/after.webp
+assets/lifestyle-knit.webp
+assets/lifestyle-woman.webp
+assets/product-front.webp
+assets/product-side-hand.webp
